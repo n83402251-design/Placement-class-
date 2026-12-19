@@ -1,0 +1,34 @@
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+class employee
+{
+public:
+    string name;
+    int empid;
+    float salary;
+
+public:
+    void display()
+    {
+        cout << "Employee Details" << endl;
+        cout << "Name: " << name << endl;
+        cout << "Employee ID: " << empid << endl;
+        cout << "Salary: " << salary << endl;
+    }
+};
+
+int main()
+{
+    employee e1;
+
+    e1.name = "Akshya";
+    e1.empid = 3636;
+    e1.salary = 30000;
+
+    e1.display();
+
+    return 0;
+}
