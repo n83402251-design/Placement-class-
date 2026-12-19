@@ -1,0 +1,49 @@
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+class Employee
+{
+public:
+    int employee_id;
+    string employee_name;
+};
+
+class Manager : public Employee
+{
+public:
+    int salary;
+
+    void display(int a)
+    {
+        cout << a << endl;
+    }
+};
+
+class Owner : public Manager
+{
+public:
+    int manager_salary;
+
+    void display()
+    {
+        cout << "Employee Name: " << employee_name << endl;
+        cout << "Employee Salary: " << salary << endl;
+        cout << "Manager Salary: " << manager_salary << endl;
+    }
+};
+
+int main()
+{
+    Owner o;
+
+    o.employee_id = 101;
+    o.employee_name = "Dara";
+    o.salary = 30000;
+    o.manager_salary = 35000;
+
+    o.display();
+
+    return 0;
+}
