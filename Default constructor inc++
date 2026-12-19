@@ -1,0 +1,20 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+class Book
+{
+public:
+    int a;
+
+    Book()
+    {
+        cout << "Hello";
+    }
+};
+
+int main()
+{
+    Book b;
+    return 0;
+}
