@@ -1,0 +1,40 @@
+#include <stdio.h>
+
+int main()
+{
+    int angle;
+
+    printf("Enter an angle: ");
+    scanf("%d", &angle);
+
+    if (angle < 90)
+    {
+        printf("Acute Angle");
+    }
+    else if (angle == 90)
+    {
+        printf("Right Angle");
+    }
+    else if (angle < 180)
+    {
+        printf("Obtuse Angle");
+    }
+    else if (angle == 180)
+    {
+        printf("Straight Angle");
+    }
+    else if (angle < 360)
+    {
+        printf("Reflex Angle");
+    }
+    else if (angle == 360)
+    {
+        printf("Complete Angle");
+    }
+    else
+    {
+        printf("Invalid Angle");
+    }
+
+    return 0;
+}
