@@ -1,0 +1,24 @@
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+class computers
+{
+public:
+    string model;
+    int year;
+
+    computers(int y = 2010, string m = "")
+    {
+        cout << y << m;
+    }
+};
+
+int main()
+{
+    computers c(2010, "Dell");
+    computers c1(2000, "apple");
+
+    return 0;
+}
